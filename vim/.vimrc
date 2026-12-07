@@ -1,5 +1,5 @@
 " <<< Vundle configuration 
-set shell=/bin/bash
+set shell=/bin/zsh
 set nocompatible              " be iMproved, required
 set hidden
 filetype off                  " required
@@ -24,7 +24,7 @@ Plug 'gu-fan/colorv.vim'
 Plug 'junegunn/goyo.vim'
 Plug 'junegunn/limelight.vim'
 Plug 'preservim/tagbar'
-Plug 'lvht/tagbar-markdown'
+"Plug 'lvht/tagbar-markdown'
 Plug 'mileszs/ack.vim'
 Plug 'mattn/calendar-vim'
 "Plugin 'honza/vim-snippets'
@@ -127,12 +127,13 @@ Plug 'nathanaelkane/vim-indent-guides'
 "Plugin 'mhinz/vim-signify'
 Plug 'osyo-manga/vim-over'
 
-Plug 'chmp/mdnav'
-Plug 'mzlogin/vim-markdown-toc'
+"Plug 'chmp/mdnav'
+Plug 'mzlogin/vim-markdown-toc' " :GenTocGFM, pour des ToC dans le fichier
 let g:vmt_dont_insert_fence = 1 " not comment around TOC
-Plug 'iamcco/markdown-preview.nvim', { 'do': { -> mkdp#util#install() }, 'for': ['markdown', 'vim-plug']}
-Plug 'jdonaldson/vim-markdown-link-convert'
-Plug 'vimwiki/vimwiki'
+"Plug 'iamcco/markdown-preview.nvim', { 'do': { -> mkdp#util#install() }, 'for': ['markdown', 'vim-plug']}
+"Plug 'jdonaldson/vim-markdown-link-convert'
+"Plug 'vimwiki/vimwiki'
+Plug 'previm/previm'
 
 Plug 'ctrlpvim/ctrlp.vim'
 Plug 'tacahiroy/ctrlp-funky'
@@ -145,8 +146,8 @@ Plug 'tpope/vim-fugitive'
 "Plugin 'tpope/vim-markdown' " not needed ?
 " https://github.com/preservim/vim-pencil
 Plug 'preservim/vim-pencil'
-Plug 'preservim/vim-pencil-colors'
-Plug 'preservim/vim-markdown'
+"Plug 'preservim/vim-pencil-colors'
+"Plug 'preservim/vim-markdown'
 Plug 'Raimondi/vim-lengthy'
 Plug 'embear/vim-localvimrc'
 Plug 'preservim/vim-wordy'
